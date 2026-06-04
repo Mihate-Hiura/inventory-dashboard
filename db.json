@@ -1,0 +1,231 @@
+{
+  "makes": [
+    {
+      "id": "mk1",
+      "name": "Toyota"
+    },
+    {
+      "id": "mk2",
+      "name": "Honda"
+    },
+    {
+      "id": "mk3",
+      "name": "Ford"
+    },
+    {
+      "id": "mk4",
+      "name": "Chevrolet"
+    },
+    {
+      "id": "mk5",
+      "name": "BMW"
+    },
+    {
+      "id": "mk6",
+      "name": "Audi"
+    }
+  ],
+  "models": [
+    {
+      "id": "md1",
+      "name": "Camry",
+      "makeId": "mk1"
+    },
+    {
+      "id": "md2",
+      "name": "Civic",
+      "makeId": "mk2"
+    },
+    {
+      "id": "md3",
+      "name": "F-150",
+      "makeId": "mk3"
+    },
+    {
+      "id": "md4",
+      "name": "Silverado",
+      "makeId": "mk4"
+    },
+    {
+      "id": "md5",
+      "name": "3 Series",
+      "makeId": "mk5"
+    },
+    {
+      "id": "md6",
+      "name": "Q5",
+      "makeId": "mk6"
+    },
+    {
+      "id": "md7",
+      "name": "RAV4",
+      "makeId": "mk1"
+    }
+  ],
+  "actionTypes": [
+    {
+      "id": "act1",
+      "name": "Price Reduction Planned"
+    },
+    {
+      "id": "act2",
+      "name": "Send to Auction"
+    },
+    {
+      "id": "act3",
+      "name": "Manager Review"
+    },
+    {
+      "id": "act4",
+      "name": "Featured Promotion"
+    }
+  ],
+  "actions": [
+    {
+      "id": "log1",
+      "name": "Price Reduction Planned",
+      "note": "Reduced by $1000",
+      "dateLogged": "2024-05-18T12:00:00.000Z"
+    },
+    {
+      "id": "log1780549836467",
+      "name": "Manager Review",
+      "note": "",
+      "dateLogged": "2026-06-04T05:10:36.467Z"
+    },
+    {
+      "id": "log1780549843763",
+      "name": "Featured Promotion",
+      "note": "sda",
+      "dateLogged": "2026-06-04T05:10:43.763Z"
+    },
+    {
+      "id": "log1780550785436",
+      "name": "Featured Promotion",
+      "note": "",
+      "dateLogged": "2026-06-04T05:26:25.436Z"
+    },
+    {
+      "id": "log1780550789045",
+      "name": "Send to Auction",
+      "note": "",
+      "dateLogged": "2026-06-04T05:26:29.045Z"
+    },
+    {
+      "id": "log1780556841448",
+      "name": "Price Reduction Planned",
+      "note": "Will reduce by $500 next week",
+      "dateLogged": "2026-06-04T07:07:21.448Z"
+    },
+    {
+      "id": "log1780556918804",
+      "name": "Price Reduction Planned",
+      "note": "Will reduce by $500 next week",
+      "dateLogged": "2026-06-04T07:08:38.804Z"
+    },
+    {
+      "id": "log1780557095019",
+      "name": "Price Reduction Planned",
+      "note": "Will reduce by $500 next week",
+      "dateLogged": "2026-06-04T07:11:35.019Z"
+    },
+    {
+      "id": "log1780557399797",
+      "name": "Price Reduction Planned",
+      "note": "Will reduce by $500 next week",
+      "dateLogged": "2026-06-04T07:16:39.797Z"
+    },
+    {
+      "id": "log1780581050858",
+      "name": "Price Reduction Planned",
+      "note": "Will reduce by $500 next week",
+      "dateLogged": "2026-06-04T13:50:50.858Z"
+    },
+    {
+      "id": "log1780581148296",
+      "name": "Price Reduction Planned",
+      "note": "Will reduce by $500 next week",
+      "dateLogged": "2026-06-04T13:52:28.296Z"
+    },
+    {
+      "id": "log1780583147408",
+      "name": "Price Reduction Planned",
+      "note": "",
+      "dateLogged": "2026-06-04T14:25:47.408Z"
+    },
+    {
+      "id": "log1780583876529",
+      "name": "Price Reduction Planned",
+      "note": "",
+      "dateLogged": "2026-06-04T14:37:56.529Z"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "v1",
+      "modelId": "md1",
+      "year": 2022,
+      "vin": "1T1B11BK4NU123456",
+      "price": 24500,
+      "daysInInventory": 45,
+      "color": "Silver"
+    },
+    {
+      "id": "v2",
+      "modelId": "md2",
+      "year": 2021,
+      "vin": "2HGFC2F58MH123456",
+      "price": 21000,
+      "daysInInventory": 95,
+      "color": "Black",
+      "actionId": "log1780583876529"
+    },
+    {
+      "id": "v3",
+      "modelId": "md3",
+      "year": 2023,
+      "vin": "1FTFW1E83NFA12345",
+      "price": 45000,
+      "daysInInventory": 15,
+      "color": "White"
+    },
+    {
+      "id": "v4",
+      "modelId": "md4",
+      "year": 2020,
+      "vin": "1GCVYAED3LZ123456",
+      "price": 35000,
+      "daysInInventory": 120,
+      "color": "Red",
+      "actionId": "log1"
+    },
+    {
+      "id": "v5",
+      "modelId": "md5",
+      "year": 2023,
+      "vin": "WBA53AR06N1234567",
+      "price": 42000,
+      "daysInInventory": 88,
+      "color": "Blue"
+    },
+    {
+      "id": "v6",
+      "modelId": "md6",
+      "year": 2019,
+      "vin": "WAUUPBFC1KA123456",
+      "price": 31000,
+      "daysInInventory": 150,
+      "color": "Grey",
+      "actionId": "log1780583147408"
+    },
+    {
+      "id": "v7",
+      "modelId": "md7",
+      "year": 2024,
+      "vin": "JTMDFREV8RD123456",
+      "price": 29000,
+      "daysInInventory": 10,
+      "color": "White"
+    }
+  ]
+}
